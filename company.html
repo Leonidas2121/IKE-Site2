@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Στοιχεία Εταιρείας – CS LIBERTY BELL GREECE</title>
+  <link rel="stylesheet" href="style2.css">
+  <meta name="description" content="Στοιχεία Εταιρείας και ΓΕΜΗ Στοιχεία Δημοσιότητας της ΙΚΕ.">
+</head>
+<body>
+
+ 
+
+  <!-- Navbar -->
+  <header class="navbar">
+     <button class="menu-btn" aria-label="Μενού" onclick="toggleMenu()">
+    &#9776;
+  </button>
+   <!-- Brand -->
+  <div class="brand-center">
+    CS LIBERTY BELL GREECE
+  </div>
+    <nav aria-label="Κύρια πλοήγηση" class="nav-bar-links">
+      <a href="index.html">Αρχική</a>
+      <a class="active" href="company.html">Στοιχεία Εταιρείας</a>
+      <a href="partners.html">Στοιχεία Εταίρων</a>
+      <a href="activities.html">Δραστηριότητες</a>
+    </nav>
+    <nav class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Αρχική</a>
+      <a class="active" href="company.html">Στοιχεία Εταιρείας</a>
+      <a href="partners.html">Στοιχεία Εταίρων</a>
+      <a href="activities.html">Δραστηριότητες</a>
+    <button class="close-menu" onclick="toggleMenu()" aria-label="Κλείσιμο">×</button>
+  </nav>
+  </header>
+
+  <!-- Main -->
+  <main class="container" id="disclosure" role="main">
+    <!-- 1) Σταθερά στοιχεία εταιρείας -->
+     <div class="table-responsive">
+      <div class="grid">
+        <section class="card" aria-labelledby="company">
+          <h2 id="company">Στοιχεία Εταιρείας</h2>
+          <div class="info-row">
+            <div class="term">Επωνυμία</div>
+            <div><strong>CS LIBERTY BELL GREECE</strong> (Μονοπρόσωπη ΙΚΕ)</div>
+          </div>
+          <div class="info-row">
+            <div class="term">Έδρα</div>
+            <div>Ολυμπιονικών 3, ΤΚ 14568, Κρυονέρι Αττικής</div>
+          </div>
+          <div class="info-row">
+            <div class="term">Τηλέφωνο</div>
+              <div>
+                <a href="tel:+302108160413">210-8160413</a><br>
+                <a href="tel:+306907336408">6907-336408</a>
+              </div>
+          </div>
+          <div class="info-row">
+            <div class="term">Email</div>
+            <div><a href="mailto:kris_spy7@yahoo.com">kris_spy7@yahoo.com</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2) Υποχρεωτικά στοιχεία δημοσιότητας -->
+    <section class="card" aria-labelledby="publicity" style="margin-top:16px">
+      <h2 id="publicity">ΓΕΜΗ – Στοιχεία Δημοσιότητας</h2>
+      <div class="table-responsive">
+        <div class="grid">
+          <div>
+            <dl>
+              <div class="info-row">
+                <dt>Αριθμός Γ.Ε.ΜΗ.</dt>
+                <dd>159853501000</dd>
+              </div>
+              <div class="info-row">
+                <dt>Αριθμός μητρώου Επιμελητηρίου</dt>
+                <dd>334528</dd>
+              </div>
+              <div class="info-row">
+                <dt>Αριθμός Φορολογικού Μητρώου (Α.Φ.Μ.)</dt>
+                <dd>801598226</dd>
+              </div>
+              <div class="info-row">
+                <dt>Κωδικός καταχώρισης Μητρώου</dt>
+                <dd>3145187</dd>
+              </div>
+              <div class="info-row">
+                <dt>Αρμόδια Δ.Ο.Υ.</dt>
+                <dd>ΚΕΦΟΔΕ ΑΤΤΙΚΗΣ</dd>
+              </div>
+            </dl>
+          </div>
+          <div>
+            <dl>
+              <div class="info-row">
+                <dt>Ημερομηνία λήξης πρώτης διαχειριστικής περιόδου</dt>
+                <dd>31/12/2021</dd>
+              </div>
+              <div class="info-row">
+                <dt>Κεφάλαιο εταιρείας</dt>
+                <dd>200.000,00 €</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+      <div style="margin-top:18px">
+        <button class="print-btn" onclick="window.print()">Εκτύπωση / Αποθήκευση σε PDF</button>
+      </div>
+    </section>
+
+    <!-- 3) Τελευταία ενημέρωση -->
+    <section class="card" aria-labelledby="last-update" style="margin-top:16px">
+      <h2 id="last-update">Τελευταία ενημέρωση</h2>
+      <p class="muted">Η σελίδα ενημερώθηκε στις <time id="lastUpdated" datetime="">—</time>.</p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+     © 2025 CS LIBERTY BELL GREECE ΙΚΕ
+  </footer>
+
+  <script>
+    // Συμπλήρωση "τελευταίας ενημέρωσης" από την ημερομηνία φόρτωσης
+    const t = new Date();
+    const el = document.getElementById('lastUpdated');
+    if(el){
+      el.dateTime = t.toISOString();
+      el.textContent = t.toLocaleDateString('el-GR',{day:'2-digit', month:'2-digit', year:'numeric'});
+    }
+  </script>
+
+   <script>
+  function toggleMenu() {
+    const menu = document.getElementById('mobileMenu');
+    menu.classList.toggle('open');
+  }
+</script>
+</body>
+</html>

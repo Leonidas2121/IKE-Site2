@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Αρχική – CS LIBERTY BELL GREECE ΜΟΝΟΠΡΟΣΩΠΗ ΙΚΕ</title>
+  <link rel="stylesheet" href="style2.css">
+  <meta name="description" content="Αρχική σελίδα της ΙΚΕ με πλοήγηση προς Στοιχεία Εταιρείας, Στοιχεία Εταίρων και Δραστηριότητες.">
+</head>
+<body>
+
+ <header class="navbar">
+   <button class="menu-btn" aria-label="Μενού" onclick="toggleMenu()">
+    &#9776;
+  </button>
+  <div class="brand-center">
+    CS LIBERTY BELL GREECE
+  </div>
+  <nav aria-label="Κύρια πλοήγηση" class="nav-bar-links">
+    <a class="active" href="index.html">Αρχική</a>
+    <a href="company.html">Στοιχεία Εταιρείας</a>
+    <a href="partners.html">Στοιχεία Εταίρων</a>
+    <a href="activities.html">Δραστηριότητες</a>
+  </nav>
+  <nav class="mobile-menu" id="mobileMenu">
+    <a class="active" href="index.html">Αρχική</a>
+    <a href="company.html">Στοιχεία Εταιρείας</a>
+    <a href="partners.html">Στοιχεία Εταίρων</a>
+    <a href="activities.html">Δραστηριότητες</a>
+    <button class="close-menu" onclick="toggleMenu()" aria-label="Κλείσιμο">×</button>
+  </nav>
+</header>
+
+
+
+
+  <main class="container">
+
+  <!-- Λίγα λόγια για εμάς -->
+  <section class="card home-card" aria-labelledby="about">
+    <h2 id="about">Λίγα λόγια για εμάς</h2>
+    <p>
+      Η <strong>CS LIBERTY BELL GREECE ΜΟΝΟΠΡΟΣΩΠΗ ΙΚΕ</strong> δραστηριοποιείται στον χώρο της φιλοξενίας και της παροχής καταλύματος. Προσφέρουμε ολοκληρωμένες λύσεις
+      που καλύπτουν κάθε ανάγκη των πελατών μας.
+    </p>
+  </section>
+
+
+
+<!-- Google Map -->
+<section class="card" aria-labelledby="map">
+  <h2 id="map">Χάρτης</h2>
+  <div class="map-responsive">
+    <iframe
+       src="https://www.google.com/maps?q=Ολυμπιονικών+3,+14568+Κρυονέρι+Αττικής&output=embed"
+      width="100%"
+      height="320"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
+
+ <!-- Bullets / Γρήγορη πλοήγηση -->
+<section class="card home-card" aria-labelledby="quicklinks">
+  <h2 id="quicklinks">Γρήγορη πλοήγηση</h2>
+  <ul class="home-links">
+    <li><a href="company.html">Στοιχεία Εταιρείας <span>→</span></a></li>
+    <li><a href="partners.html">Στοιχεία Εταίρων <span>→</span></a></li>
+    <li><a href="activities.html">Δραστηριότητες <span>→</span></a></li>
+  </ul>
+</section>
+
+</main>
+
+
+  <footer>
+     © 2025 CS LIBERTY BELL GREECE ΜΟΝΟΠΡΟΣΩΠΗ ΙΚΕ</footer>
+
+  <script>
+  function toggleMenu() {
+    const menu = document.getElementById('mobileMenu');
+    menu.classList.toggle('open');
+  }
+</script>
+
+</body>
+</html>
